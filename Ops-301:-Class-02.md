@@ -23,4 +23,4 @@ SMTP use TCP port 25 TLS encryption uses TCP 587
 HTTP uses TCP port 80
 HTTPS uses TCP port 443
 RDP uses TCP port 3389
-Ping TCp port 1521
+Ping does not use port
