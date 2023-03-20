@@ -2,7 +2,7 @@
 to allow multiple devices to access the internet through a single public address. 
 
 * At what layer of the OSI model does NAT happen?
-Transport layer
+Layer 3
 
 * What happens to packets when NAT runs out of addresses in the pool of available IPs?
 the packets will be dropped and an internet control message protocol host unreachable packet to the destinations is sent. 
