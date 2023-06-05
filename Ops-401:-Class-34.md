@@ -6,9 +6,9 @@
 
 * The six stages of a computer forensics examination are:
 
-Identification: Finding potential sources of digital evidence.
-Preservation: Safeguarding the evidence to maintain its integrity.
-Collection: Gathering the relevant data from devices or systems.
-Examination: Analyzing the collected data using forensic tools.
-Analysis: Interpreting the findings and reconstructing events.
-Reporting: Documenting the investigation process and presenting the findings.
+1. Identification: Finding potential sources of digital evidence.
+2. Preservation: Safeguarding the evidence to maintain its integrity.
+3. Collection: Gathering the relevant data from devices or systems.
+4. Examination: Analyzing the collected data using forensic tools.
+5. Analysis: Interpreting the findings and reconstructing events.
+6. Reporting: Documenting the investigation process and presenting the findings.
