@@ -6,9 +6,9 @@
 
 * There are two types of sniffing attacks:
 
-Passive Sniffing: The attacker silently listens and captures the network data without disrupting it. They can gather information without being noticed, but they need network access.
+- Passive Sniffing: The attacker silently listens and captures the network data without disrupting it. They can gather information without being noticed, but they need network access.
 
-Active Sniffing: The attacker not only captures the data but also changes or injects their own packets into the network. They have more control but are more likely to be detected.
+- Active Sniffing: The attacker not only captures the data but also changes or injects their own packets into the network. They have more control but are more likely to be detected.
 
 3. How does encryption protect traffic against sniffing attacks?
 
